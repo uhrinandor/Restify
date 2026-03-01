@@ -61,7 +61,7 @@ jobs:
                 cache-dependency-path: RestifyClient/package-lock.json
 
             - name: Download OpenAPI spec
-              uses: actions/download-artifact@v7
+              uses: actions/download-artifact@v8
               with:
                   name: openapi-spec
                   path: ./RestifyClient/openapi
@@ -96,7 +96,7 @@ jobs:
               uses: docker/setup-qemu-action@v3
 
             - name: Download OpenAPI spec
-              uses: actions/download-artifact@v7
+              uses: actions/download-artifact@v8
               with:
                 name: openapi-spec
                 path: ./RestifyClient/openapi
