@@ -108,7 +108,7 @@ jobs:
                 password: ${{ secrets.GITHUB_TOKEN }}
 
             - name: Package Server
-              uses: docker/build-push-action@v6
+              uses: docker/build-push-action@v7
               with:
                   push: true
                   file: ./RestifyServer/Dockerfile
@@ -116,7 +116,7 @@ jobs:
                   tags: ghcr.io/${{ github.repository_owner }}/restify-server:latest
 
             - name: Package Client
-              uses: docker/build-push-action@v6
+              uses: docker/build-push-action@v7
               with:
                   push: true
                   context: ./RestifyClient
